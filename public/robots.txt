@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://free-meta-tags.codama.dev/sitemap.xml

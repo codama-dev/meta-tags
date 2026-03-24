@@ -1,0 +1,150 @@
+{
+  "app": {
+    "title": "Generador de Meta Tags",
+    "tagline": "Genera meta tags HTML para SEO, Open Graph y Twitter Cards"
+  },
+  "pageHeader": {
+    "title": "Generador de Meta Tags",
+    "subtitle": "Genera meta tags HTML perfectas para SEO, Open Graph y Twitter Cards. Vista previa de tu apariencia en buscadores y redes sociales."
+  },
+  "tool": {
+    "pageTitle": "Titulo de pagina",
+    "pageTitlePlaceholder": "Mi sitio web increible - Los mejores productos en linea",
+    "description": "Meta descripcion",
+    "descriptionPlaceholder": "Una breve descripcion del contenido de tu pagina para motores de busqueda y redes sociales.",
+    "keywords": "Palabras clave",
+    "keywordsPlaceholder": "palabra1, palabra2, palabra3",
+    "canonicalUrl": "URL canonica",
+    "canonicalUrlPlaceholder": "https://ejemplo.com/pagina",
+    "author": "Autor",
+    "authorPlaceholder": "Juan Perez",
+    "robots": "Robots",
+    "ogImage": "URL de imagen OG",
+    "ogImagePlaceholder": "https://ejemplo.com/imagen.jpg",
+    "ogType": "Tipo OG",
+    "twitterCard": "Tipo de Twitter Card",
+    "googlePreview": "Vista previa de Google",
+    "facebookPreview": "Vista previa de Facebook / Open Graph",
+    "twitterPreview": "Vista previa de Twitter Card",
+    "generatedCode": "Meta tags HTML generadas",
+    "copy": "Copiar HTML",
+    "copied": "Copiado!",
+    "copiedToClipboard": "Meta tags copiadas al portapapeles",
+    "copyFailed": "Error al copiar",
+    "titleTooLong": "El titulo tiene mas de 60 caracteres - puede cortarse en los resultados de busqueda",
+    "descriptionTooLong": "La descripcion tiene mas de 160 caracteres - puede cortarse en los resultados de busqueda",
+    "characters": "caracteres",
+    "index": "index",
+    "noindex": "noindex",
+    "follow": "follow",
+    "nofollow": "nofollow",
+    "summary": "summary",
+    "summaryLargeImage": "summary_large_image",
+    "website": "website",
+    "article": "article",
+    "indexing": "Indexacion",
+    "following": "Seguimiento",
+    "formSection": "Configuracion de Meta Tags",
+    "previewSection": "Vistas previas en vivo",
+    "noTitle": "Sin titulo",
+    "noDescription": "Sin descripcion",
+    "noUrl": "ejemplo.com"
+  },
+  "theme": {
+    "toggle": "Cambiar tema",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "share": {
+    "title": "Te gusta? Compartelo!",
+    "description": "Ayuda a otros a descubrir esta herramienta gratuita",
+    "message": "Mira este generador de Meta Tags gratuito de Codama - genera meta tags de SEO, Open Graph y Twitter Cards al instante!",
+    "button": "Compartir",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "x": "X (Twitter)",
+    "linkedin": "LinkedIn",
+    "email": "Correo",
+    "copyLink": "Copiar enlace",
+    "copied": "Copiado!",
+    "linkCopied": "Enlace copiado al portapapeles",
+    "copyFailed": "No se pudo copiar el enlace",
+    "hideAfterDownload": "No mostrar de nuevo",
+    "scanOrShare": "Comparte usando los botones de abajo",
+    "shareVia": "Elige tu forma favorita de compartir",
+    "freeForever": "100% gratis, para siempre. Hecho para la comunidad.",
+    "cardHint": "Ayuda a otros a descubrir esta herramienta"
+  },
+  "footer": {
+    "createdWith": "Creado con",
+    "freeBy": "100% gratis para la comunidad por",
+    "moreTools": "Mas herramientas gratuitas de Codama"
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "English",
+    "de": "Deutsch",
+    "es": "Espanol",
+    "he": "עברית"
+  },
+  "nav": {
+    "menu": "Menu",
+    "home": "Inicio",
+    "about": "Acerca de",
+    "getAQuote": "Solicitar presupuesto",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Cerrar menu"
+  },
+  "about": {
+    "intro": "Esta pagina fue creada por el equipo de Codama. Somos una agencia de software que construye productos digitales y ayuda a las empresas a crecer.",
+    "hero": {
+      "title": "Damos vida a tu vision digital. Inteligente, escalable y listo para lanzar.",
+      "subtitle": "Trabajamos contigo para crear soluciones personalizadas que ayuden a tu negocio a crecer."
+    },
+    "getAQuote": "Solicitar presupuesto",
+    "backToTool": "Volver a la herramienta",
+    "ourServices": "Nuestros servicios",
+    "services": {
+      "webApps": {
+        "title": "Aplicaciones web",
+        "description": "Construimos aplicaciones web personalizadas que son rapidas, confiables y faciles de usar.",
+        "tag1": "Diseno responsive",
+        "tag2": "Stack moderno",
+        "tag3": "Alto rendimiento"
+      },
+      "mobile": {
+        "title": "Aplicaciones moviles",
+        "description": "Disenamos y desarrollamos aplicaciones moviles que se alinean con tus objetivos de negocio.",
+        "tag1": "Nativo y multiplataforma",
+        "tag2": "UX intuitiva",
+        "tag3": "Arquitectura escalable"
+      },
+      "automation": {
+        "title": "Automatizacion e IA",
+        "description": "Te ayudamos a ahorrar tiempo y trabajar de manera mas inteligente con herramientas de IA y automatizacion.",
+        "tag1": "Automatizacion de procesos",
+        "tag2": "Herramientas de IA",
+        "tag3": "Eficiencia en flujos"
+      },
+      "dataBi": {
+        "title": "Datos y BI",
+        "description": "Convertimos tus datos de negocio en insights claros y accionables.",
+        "tag1": "Dashboards personalizados",
+        "tag2": "Integracion de plataformas",
+        "tag3": "Insights accionables"
+      },
+      "businessWebsites": {
+        "title": "Sitios web empresariales",
+        "description": "Creamos sitios web WordPress modernos y faciles de gestionar que se ven geniales en cualquier dispositivo.",
+        "tag1": "Expertos en WordPress",
+        "tag2": "Listo para negocios",
+        "tag3": "SEO optimizado"
+      }
+    },
+    "whyChoose": {
+      "title": "Por que elegir Codama",
+      "quote": "Tu conoces tu negocio mejor que nadie. Por eso empezamos escuchando y luego nos sumergimos en tu industria."
+    }
+  }
+}
